@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Cafeteria da Luna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="titulo-principal">Cafeteria da Luna</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <h2>Entre em contato</h2>
+            <p>Entre em contato com a cafeteria solicitando orçamento de bolos e cafés da manhã.</p>
+
+            <form id="formContato" action="#" method="post">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="Seu telefone" required>
+
+                <label for="pedido">Pedido:</label>
+                <textarea id="pedido" name="pedido" rows="5" placeholder="Descreva seu pedido de orçamento..." required></textarea>
+
+                <button type="submit">Enviar Pedido</button>
+            </form>
+
+            <div id="mensagemConfirmacao" class="mensagem-confirmacao"></div>
+        </section>
+
+        <footer>
+            <p>Endereço: Rua Esmeralda, 123 - Buenos Aires, Argentina</p>
+            <p>Telefone: (11) 99999-9999</p>
+            <p>Horário de Funcionamento: Segunda a Domingo - 09:00 às 22:00</p>
+        </footer>
+    </div>
+
+    <script>
+        const form = document.getElementById('formContato');
+        const mensagemDiv = document.getElementById('mensagemConfirmacao');
+
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            mensagemDiv.textContent = 'Seu pedido foi enviado com sucesso! Em breve entraremos em contato.';
+            mensagemDiv.style.display = 'block';
+
+            form.reset();
+
+            setTimeout(() => {
+                mensagemDiv.style.display = 'none';
+                mensagemDiv.textContent = '';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>

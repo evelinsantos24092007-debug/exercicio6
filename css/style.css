@@ -1,0 +1,141 @@
+/* Definição do estilo geral do corpo da página */
+body {
+    background-color: #1a1a1a; /* Cor de fundo escura, como o espaço */
+    font-family: Arial, Helvetica, sans-serif;
+    color: #cccccc;
+}
+
+/* O container principal que centraliza o conteúdo do blog.
+    A propriedade 'width: 960px' define uma largura fixa para o container.
+    A propriedade 'margin: auto' centraliza o container horizontalmente na página,
+    calculando margens iguais à esquerda e à direita.
+*/
+.container {
+    width: 960px;
+    margin: auto;
+    background-color: #0d1b2a; /* Um azul bem escuro para o fundo do conteúdo */
+}
+
+/* Estilo agrupado para o cabeçalho e rodapé */
+header, footer {
+    background-color: #03071e; /* Um tom quase preto para destaque */
+    color: #e0e1dd;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Estilo para o título principal, usando a fonte importada do Google Fonts */
+header h1 {
+    font-family: 'Sixtyfour', sans-serif;
+    font-size: 52px;
+    color: #ffd700; /* Cor amarela, lembrando o logo de Star Wars */
+    margin: 0;
+}
+
+/* Estilo para a barra de navegação */
+nav {
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none; /* Remove os marcadores da lista */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline; /* Coloca os itens do menu na mesma linha */
+    margin: 0 15px;
+}
+
+/* Estilo para os links de navegação.
+    A propriedade 'text-decoration: none;' serve para remover o sublinhado
+    padrão dos links, deixando a aparência mais limpa.
+*/
+nav a, section a {
+    text-decoration: none;
+    color: #ffd700; /* Cor amarela para os links */
+    font-weight: bold;
+}
+
+/* Seletor de evento 'hover' para os links */
+nav a:hover, section a:hover {
+    color: #ffffff; /* Muda a cor do link quando o mouse passa por cima */
+}
+
+/* Estilo geral para as seções de conteúdo */
+section {
+    padding: 20px;
+}
+
+/* Seletor de ID para a imagem principal (banner) */
+#banner {
+    width: 960px; /* Define a largura da imagem para preencher o container */
+}
+
+/* --- ESTILOS DA PÁGINA DE MENU (TABELA) --- */
+table {
+    width: 100%; /* A tabela ocupa 100% da largura da section */
+    margin: 20px auto; /* Centraliza a tabela e adiciona margem */
+    text-align: center;
+    border-collapse: collapse; /* Remove o espaçamento duplo das bordas */
+}
+
+/* Estilo para as células do cabeçalho e do corpo da tabela */
+th, td {
+    padding: 10px; /* Espaçamento interno */
+    text-align: left;
+    border-bottom: 1px solid #4a4e69; /* Linha de separação */
+}
+
+/* Seletor de evento 'hover' para as linhas da tabela */
+tbody tr:hover {
+    background-color: #4a4e69; /* Altera a cor da linha ao passar o mouse */
+}
+
+/* Seletor aninhado para as imagens dentro da tabela */
+.produto-img {
+    width: 100px; /* Largura da imagem do produto */
+    height: auto;
+    border-radius: 15px; /* Bordas arredondadas */
+}
+
+/* --- ESTILOS DA PÁGINA DE CONTATO (FORMULÁRIO) --- */
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 1px solid #4a4e69;
+    padding: 20px;
+}
+
+legend {
+    color: #ffd700;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Estilo para caixas de texto e textarea */
+input[type="text"], input[type="tel"], textarea {
+    width: 100%; /* Ocupa 100% da largura disponível */
+    padding: 10px; /* Espaçamento interno */
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #4a4e69;
+    background-color: #1b263b;
+    color: #e0e1dd;
+    box-sizing: border-box; /* Garante que padding não afete a largura total */
+}
+
+/* Seletor de evento 'focus' para os campos do formulário */
+input[type="text"]:focus, input[type="tel"]:focus, textarea:focus {
+    background-color: #415a77; /* Destaque ao clicar no campo */
+    outline: none; /* Remove a borda padrão do navegador */
+}
+
+label {
+    display: block; /* Faz com que a label ocupe uma linha inteira */
+    margin-top: 10px;
+}
